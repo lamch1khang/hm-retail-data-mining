@@ -1,0 +1,13 @@
+# Chỉ giữ lại settings.json trong thư mục .vscode
+.vscode/*
+!.vscode/settings.json
+
+# Bỏ qua môi trường ảo và dữ liệu nặng
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+tieu_luan/
+# Bỏ qua file nháp của Quarto
+/.quarto/
+*_files/
